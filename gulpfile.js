@@ -1,0 +1,31 @@
+/* gulpfile.js */
+
+// eslint-disable-next-line import/no-unresolved
+const uswds = require('@uswds/compile');
+
+/**
+ * USWDS version
+ */
+
+uswds.settings.version = 3;
+
+/**
+ * Path settings
+ * Set as many as you need
+ */
+
+uswds.paths.dist.css = './css';
+uswds.paths.dist.theme = './sass';
+
+
+
+/**
+ * Exports
+ * Add as many as you need
+ */
+
+exports.compile = uswds.compile;
+exports.watch = uswds.watch;
+exports.init = uswds.init;
+exports.updateUswds = uswds.updateUswds;
+exports.default = uswds.watch;

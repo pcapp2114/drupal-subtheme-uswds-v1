@@ -1,0 +1,106 @@
+{%
+set classes = [
+'paragraph',
+'paragraph--type--' ~ paragraph.bundle|clean_class,
+view_mode ? 'paragraph--view-mode--' ~ view_mode|clean_class,
+]
+%}
+{% block paragraph %}
+<div{{ attributes.addClass(classes) }}>
+  {% block content %}
+
+  {% if uswds_grid_class %}
+  <div class="{{ uswds_grid_class }}">
+    {% endif %}
+
+    {# card start #}
+
+    <h3 class="site-preview-heading">Default card</h3>
+    <div class="usa-card-group">
+      
+      <div class="usa-card tablet:grid-col-4">
+        <div class="usa-card__container">
+          <div class="usa-card__media">
+            <div class="usa-card__img">
+              <a href="{{ content.field_link_1[0]['#url']|render }}">{{ content.field_media_1.0 }}</a>
+            </div>
+          </div>
+          <div class="usa-card__header">
+            <h4 class="usa-card__heading">
+            <a href="{{ content.field_link_1[0]['#url']|render }}">{{ content.field_title_1.0 }}</a>
+            </h4>
+          </div>
+          
+          <div class="usa-card__body">
+            <p>
+              {{ content.field_description_1.0 }}
+            </p>
+          </div>
+          <div class="usa-card__footer">
+            empty footer
+          </div>
+        </div>
+      </div>
+
+
+      <div class="usa-card tablet:grid-col-4">
+        <div class="usa-card__container">
+          <div class="usa-card__media">
+            <div class="usa-card__img">
+              <a href="{{ content.field_link_2[0]['#url']|render }}">{{ content.field_media_2.0 }}</a>
+            </div>
+          </div>
+          <div class="usa-card__header">
+            <h4 class="usa-card__heading">
+            <a href="{{ content.field_link_2[0]['#url']|render }}">{{ content.field_title_2.0 }}</a>
+            </h4>
+          </div>
+          
+          <div class="usa-card__body">
+            <p>
+              {{ content.field_description_2.0 }}
+            </p>
+          </div>
+          <div class="usa-card__footer">
+            empty footer
+          </div>
+        </div>
+      </div>
+
+
+      <div class="usa-card tablet:grid-col-4">
+        <div class="usa-card__container">
+          <div class="usa-card__media">
+            <div class="usa-card__img">
+              <a href="{{ content.field_link_3[0]['#url']|render }}">{{ content.field_media_3.0 }}</a>
+            </div>
+          </div>
+          <div class="usa-card__header">
+            <h4 class="usa-card__heading">
+            <a href="{{ content.field_link_3[0]['#url']|render }}">{{ content.field_title_3.0 }}</a>
+            </h4>
+          </div>
+          
+          <div class="usa-card__body">
+            <p>
+              {{ content.field_description_3.0 }}
+            </p>
+          </div>
+          <div class="usa-card__footer">
+            empty footer
+          </div>
+        </div>
+      </div>
+
+
+    </div>
+
+    {# card end #}
+
+    {% if uswds_grid_class %}
+  </div>
+  {% endif %}
+
+  {% endblock %}
+  </div>
+  {% endblock paragraph %}

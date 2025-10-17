@@ -1,0 +1,27 @@
+/*
+----------------------------------------
+USWDS with settings overrides
+----------------------------------------
+Set the correct paths for images and fonts
+Plus customize colors, typography, and more
+----------------------------------------
+*/
+
+@forward "uswds-core" with (
+  // ===== PATHS (Required) =====
+  $theme-image-path: "../assets/uswds/img",
+  $theme-font-path: "../assets/uswds/fonts",
+
+  // ===== BASE COLORS =====
+  $theme-color-base-family: "gray-warm",
+  $theme-color-base-light: "gray-warm-5",
+  $theme-color-base-darkest: "gray-warm-90",
+
+  // ===== TYPOGRAPHY - Use Merriweather for everything =====
+  $theme-font-type-serif: "merriweather",
+  $theme-font-role-ui: "serif",
+  $theme-font-role-heading: "serif",
+  $theme-font-role-body: "serif",
+  $theme-body-font-size: "sm",
+  $theme-body-line-height: 5
+);

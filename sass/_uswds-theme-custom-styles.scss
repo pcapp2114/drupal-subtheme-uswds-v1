@@ -1,0 +1,35 @@
+/*
+* * * * * ==============================
+* * * * * ==============================
+* * * * * ==============================
+* * * * * ==============================
+========================================
+========================================
+========================================
+----------------------------------------
+USWDS THEME CUSTOM STYLES
+----------------------------------------
+!! Copy this file to your project's
+   sass root. Don't edit the version
+   in node_modules.
+----------------------------------------
+Custom project SASS goes here.
+
+i.e.
+@include u-padding-right('05');
+----------------------------------------
+*/
+
+@use "uswds-core" as *;
+
+// ===== CUSTOM STYLES AND OVERRIDES =====
+
+// Custom CSS rules
+.usa-logo__text {
+   font-size: 4rem;
+}
+
+// Custom footer background using gray-warm-90
+.usa-footer {
+  background-color: color("gray-warm-90");
+}

@@ -1,0 +1,21 @@
+assets:
+  version: VERSION
+  css:
+    theme:
+      css/styles.css: {}
+  js:
+    assets/uswds/js/uswds-init.min.js: {}
+    assets/uswds/js/uswds.min.js: {}
+
+# Custom assets library
+# Add your custom JS files here as you create them
+custom:
+  version: VERSION
+  js:
+    assets/custom/js/custom.js: {}
+  # If you need custom CSS for your JS components, add it here:
+  # css:
+  #   theme:
+  #     assets/custom/css/custom-styles.css: {}
+  dependencies:
+    - uswds_base_subtheme/assets
